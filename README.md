@@ -10,7 +10,7 @@ with lightweight equations, based on finite-deformation finite element analysis 
 Give it the motion of the thorax; it returns the displacement of 19 points on the breast surface. It replaces minutes of
 FEM with about 1 ms per frame. For adult bodies only.
 
-[日本語の説明](README.ja.md) · **[How to use it](docs/USAGE.md)** · [Equations](docs/MODEL.md) · **[Paper (PDF, in Japanese)](paper/NatuPy_paper_ja.pdf)**
+[日本語の説明](README.ja.md) · **[How to use it](docs/USAGE.md)** · [Equations](docs/MODEL.md) · **[Paper (PDF)](paper/NatuPy_paper_en.pdf)** ([Japanese](paper/NatuPy_paper_ja.pdf))
 
 - Pure Python (3.9+), standard library only, no display needed
 - 9 sizes from 100 mL to **984.55 mL per breast (the largest size)** x 4 conditions (`none`, `bra`, `sports`, `bikini`)
@@ -114,16 +114,17 @@ on motion outside the fit, the mean error was 0.61 mm (RMSE over 19 points) and 
 
 ## Paper
 
-The derivation, the fitting procedure and the full validation are described in a three-page report in Japanese:
+The derivation, the fitting procedure and the full validation are described in a three-page report, in English and in Japanese:
 
-> るー, "Nonlinear Reduced-Order Fitting and Verification of FEM-Based Breast Surface Displacement for Real-Time 3D
-> Avatars", 29 December 2026. [paper/NatuPy_paper_ja.pdf](paper/NatuPy_paper_ja.pdf)
+> るー, "Nonlinear Reduced-Order Fitting and Verification of FEM-Based Breast Surface Displacement for 3D Avatars",
+> 29 December 2026. [English](paper/NatuPy_paper_en.pdf) · [Japanese](paper/NatuPy_paper_ja.pdf)
 
 | In the paper | In NatuPy |
 |---|---|
-| individual model (個別式) | `SwayModel` with the standard `softness=1`, `damping=1` |
-| new / old running input | `validation/run_unseen.csv` / `run_fitted.csv` |
-| first evaluation, adjustment, additional and earlier evaluation (dance) | `unseen`, `fitted`, `development` in `validation/results.csv` |
+| individual formula (個別式) | `SwayModel` with the standard `softness=1`, `damping=1` |
+| new / legacy running input | `validation/run_unseen.csv` / `run_fitted.csv` |
+| first-eval; tuned; additional and previously evaluated (dance) | `unseen`; `fitted`; `development` in `validation/results.csv` |
+| bare, bra, sports bra, bikini | `none`, `bra`, `sports`, `bikini` |
 
 The interpolation between the nine sizes (`coeff_root`) in the paper is not part of NatuPy.
 

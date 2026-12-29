@@ -10,7 +10,7 @@
 
 胸郭の動きを入れると、胸の表面19点のずれが返ります。FEM（有限要素解析）では数分かかる計算を、1コマ約1ミリ秒で行います。大人の体だけを対象にしています。
 
-[English](README.md) · **[詳しい使い方](docs/USAGE.ja.md)** · [式の説明（英語）](docs/MODEL.md) · **[論文（PDF）](paper/NatuPy_paper_ja.pdf)**
+[English](README.md) · **[詳しい使い方](docs/USAGE.ja.md)** · [式の説明（英語）](docs/MODEL.md) · **[論文（PDF）](paper/NatuPy_paper_ja.pdf)**（[英語版](paper/NatuPy_paper_en.pdf)）
 
 - Python 3.9以上の標準機能だけで動く。画面は不要
 - 片側100 mLから**最大984.55 mL**までの9サイズ × 4条件（`none` なし、`bra` ブラ、`sports` スポブラ、`bikini` ビキニ）
@@ -115,8 +115,8 @@ SwayModel(400, "bra", adult=True, softness=1.5, damping=0.5)
 
 式の導出、係数の決め方、検証の詳細は論文にまとめています。
 
-> るー「3Dアバター適用に向けた胸部動的FEM変位応答の非線形簡易式フィッティング」2026年12月29日（日本語、3ページ）
-> [paper/NatuPy_paper_ja.pdf](paper/NatuPy_paper_ja.pdf)
+> るー「3Dアバター適用に向けた胸部動的FEM変位応答の非線形簡易式フィッティング」2026年12月29日（3ページ）
+> [日本語版](paper/NatuPy_paper_ja.pdf) · [英語版](paper/NatuPy_paper_en.pdf)
 
 | 論文での呼び方 | NatuPyでは |
 |---|---|
