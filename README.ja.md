@@ -10,7 +10,7 @@
 
 胸郭の動きを入れると、胸の表面19点のずれが返ります。FEM（有限要素解析）では数分かかる計算を、1コマ約1ミリ秒で行います。大人の体だけを対象にしています。
 
-[English](README.md) · **[詳しい使い方](docs/USAGE.ja.md)** · [式の説明（英語）](docs/MODEL.md) · **[論文（PDF）](paper/NatuPy_paper_ja.pdf)**（[英語版](paper/NatuPy_paper_en.pdf)）
+[English](README.md) · [简体中文](README.zh-CN.md) · **[詳しい使い方](docs/USAGE.ja.md)** · [式の説明（英語）](docs/MODEL.md) · **[論文（PDF）](paper/NatuPy_paper_ja.pdf)**（[英語版](paper/NatuPy_paper_en.pdf)）
 
 - Python 3.9以上の標準機能だけで動く。画面は不要
 - 片側100 mLから**最大984.55 mL**までの9サイズ × 4条件（`none` なし、`bra` ブラ、`sports` スポブラ、`bikini` ビキニ）

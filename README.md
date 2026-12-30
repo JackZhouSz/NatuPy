@@ -10,7 +10,7 @@ with lightweight equations, based on finite-deformation finite element analysis 
 Give it the motion of the thorax; it returns the displacement of 19 points on the breast surface. It replaces minutes of
 FEM with about 1 ms per frame. For adult bodies only.
 
-[日本語の説明](README.ja.md) · **[How to use it](docs/USAGE.md)** · [Equations](docs/MODEL.md) · **[Paper (PDF)](paper/NatuPy_paper_en.pdf)** ([Japanese](paper/NatuPy_paper_ja.pdf))
+[日本語の説明](README.ja.md) · [简体中文说明](README.zh-CN.md) · **[How to use it](docs/USAGE.md)** · [Equations](docs/MODEL.md) · **[Paper (PDF)](paper/NatuPy_paper_en.pdf)** ([Japanese](paper/NatuPy_paper_ja.pdf))
 
 - Pure Python (3.9+), standard library only, no display needed
 - 9 sizes from 100 mL to **984.55 mL per breast (the largest size)** x 4 conditions (`none`, `bra`, `sports`, `bikini`)
