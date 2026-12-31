@@ -65,22 +65,24 @@ Smooth captured motion first: the input contains second derivatives.
 
 One breast, in mL: 100, 200, 300, 400, 534.21, 635.07, 743.54, 859.93, **984.55 (largest)**. Other values raise an error.
 
-As a rough guide, the nine sizes correspond to these cup sizes. The letters assume JP sizing with an underbust around
-65–75 cm and tissue near 1 g/mL; cup volume grows with the band and varies by brand, so use them for orientation
-only — the model itself knows nothing but the volume. Every size runs in all four conditions
+As a rough guide, the table below maps each single-breast volume to its FEM tissue mass (at 0.935 g/mL) and
+approximate JP/EU single-letter cup sizes (where E ≈ US DD and F ≈ US DDD), based on standard single-breast
+cup-volume tables (~240 mL for 70A/32A up to ~1,000 mL for 70H/32H). Cup letters shift by about one letter per
+band size (band 75 / US 34 is roughly one letter smaller) and vary by brand and shape, so use them for
+orientation only — the model itself knows nothing but the volume. Every size runs in all four conditions
 (`none`, `bra`, `sports`, `bikini`).
 
-| Volume of one breast (mL) | ≈ Cup size |
-|---|---|
-| 100 | A |
-| 200 | B |
-| 300 | C |
-| 400 | D |
-| 534.21 | D–E |
-| 635.07 | E |
-| 743.54 | E–F |
-| 859.93 | F |
-| **984.55 (largest)** | F–G |
+| Volume of one breast (mL) | FEM mass (g) | ≈ Cup (band 70 / US 32) | ≈ Cup (band 65 / US 30) |
+|---|---|---|---|
+| 100 | 94 | ≤ A | AA–A |
+| 200 | 187 | A | A–B |
+| 300 | 281 | B | C |
+| 400 | 374 | C | D |
+| 534.21 | 499 | D–E | E–F |
+| 635.07 | 594 | E | F |
+| 743.54 | 695 | F | G |
+| 859.93 | 804 | G | H |
+| **984.55 (largest)** | 921 | H | I |
 
 ### Stronger sway
 
