@@ -65,6 +65,23 @@ Smooth captured motion first: the input contains second derivatives.
 
 One breast, in mL: 100, 200, 300, 400, 534.21, 635.07, 743.54, 859.93, **984.55 (largest)**. Other values raise an error.
 
+As a rough guide, the nine sizes correspond to these cup sizes. The letters assume JP sizing with an underbust around
+65–75 cm and tissue near 1 g/mL; cup volume grows with the band and varies by brand, so use them for orientation
+only — the model itself knows nothing but the volume. Every size runs in all four conditions
+(`none`, `bra`, `sports`, `bikini`).
+
+| Volume of one breast (mL) | ≈ Cup size |
+|---|---|
+| 100 | A |
+| 200 | B |
+| 300 | C |
+| 400 | D |
+| 534.21 | D–E |
+| 635.07 | E |
+| 743.54 | E–F |
+| 859.93 | F |
+| **984.55 (largest)** | F–G |
+
 ### Stronger sway
 
 ```python
